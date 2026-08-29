@@ -1,13 +1,155 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ICT & New Media Learning Hub
 
-## Getting Started
+A comprehensive, interactive educational platform for learning ICT (Information and Communication Technology) and New Media concepts. This platform combines 6 practical topics with modern e-learning features including interactive activities, quizzes, mind maps, presentations, and more.
 
-First, run the development server:
+## 🎯 Project Overview
+
+This educational website provides a complete learning experience for students studying ICT and New Media, featuring:
+
+- **6 Comprehensive Topics** covering ICT fundamentals, e-learning systems, learning objects, and internet infrastructure
+- **Interactive Learning Tools** including presentations, mind maps, posters, and activities
+- **Assessment System** with topic quizzes and a final comprehensive assessment
+- **Student Dashboard** tracking progress and achievements
+- **Practical Tools** for creating learning objects, posters, and mind maps
+- **Responsive Design** optimized for desktop and mobile devices
+
+## 📚 Topics Covered
+
+### Topic 1: Orientation to ICT and New Media
+Understanding ICT fundamentals and the role of new media in modern education
+
+### Topic 2: E-Learning Systems & Learning Objects
+Explore e-learning systems and the development of reusable learning objects
+
+### Topic 3: Characteristics & Components of Learning Objects
+Deep dive into the 7 key characteristics and typical components
+
+### Topic 4: Hands-on Learning Object Development
+Practical experience creating and developing learning objects
+
+### Topic 5: Practical LO Development & Evaluation
+Develop complete learning objects and evaluate effectiveness
+
+### Topic 6: Internet & E-Learning
+Understand internet infrastructure supporting e-learning
+
+## 🛠️ Technology Stack
+
+- **Framework**: Next.js 16.3.3 with TypeScript
+- **Styling**: Tailwind CSS
+- **UI Components**: React Icons, Framer Motion
+- **State Management**: Zustand
+- **Charts**: Recharts
+
+## 📁 Project Structure
+
+```
+src/
+├── app/                    # Next.js app routes
+├── components/            # React components
+├── content/               # Educational content
+├── types/                 # TypeScript definitions
+├── lib/                   # Utility functions
+├── hooks/                 # Custom React hooks
+├── contexts/              # React context providers
+├── store/                 # State management
+└── utils/                 # Helper functions
+```
+
+## 🎓 Core Features
+
+1. **Interactive Presentations** - Slide-based content delivery
+2. **Mind Maps** - Visual concept organization and navigation
+3. **Educational Posters** - Infographics and visual learning
+4. **Interactive Activities** - Matching, drag-and-drop, flashcards
+5. **Quiz Engine** - Comprehensive assessment system
+6. **Student Dashboard** - Progress tracking and analytics
+7. **Practical Activities** - Step-by-step learning exercises
+
+## 🚀 Getting Started
+
+### Installation
 
 ```bash
+cd c:\demo
+npm install
 npm run dev
-# or
-yarn dev
+```
+
+The application will be available at `http://localhost:3000`
+
+### Building for Production
+
+```bash
+npm run build
+npm start
+```
+
+## 📊 Key Statistics
+
+- **10+ Comprehensive Quizzes** (1 per topic + final assessment)
+- **30+ Learning Objectives**
+- **6 Interactive Topics**
+- **70 Quiz Questions** with detailed feedback
+- **6 Presentations** with 30+ slides
+- **6 Mind Maps** covering key concepts
+- **6 Interactive Activities**
+- **Responsive Design** for all devices
+
+## 🔧 Customization
+
+### Adding New Topics
+
+1. Add topic data to `src/content/topics.ts`
+2. Follow the existing Topic interface
+3. Include all required content sections
+4. Add quiz questions with feedback
+
+### Modifying Styles
+
+- Update Tailwind CSS in components
+- Modify color schemes in component props
+- Edit `src/app/globals.css` for global styles
+
+## 📝 Content Guidelines
+
+When adding content:
+- Keep objectives specific and measurable
+- Provide multiple learning modalities
+- Include practical examples
+- Ensure accessibility compliance
+- Add feedback for all assessments
+- Use consistent terminology
+- Provide visual elements
+- Include comprehensive summaries
+
+## 🌐 Browser Support
+
+- Chrome/Edge (latest)
+- Firefox (latest)
+- Safari (latest)
+- Mobile browsers
+
+## 🚧 Future Enhancements
+
+- User authentication system
+- Backend API integration
+- Learning object builder tool
+- Advanced poster editor
+- Interactive mind map editor
+- Collaborative learning features
+- Certificate generation
+- Multiple language support
+- Video content integration
+- Discussion forums
+
+## 📄 License
+
+This educational platform is provided for educational purposes.
+
+---
+
+**Start learning ICT and New Media today! 🚀**
 # or
 pnpm dev
 # or
