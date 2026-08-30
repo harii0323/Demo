@@ -185,11 +185,11 @@ export const FINAL_TOPICS: Topic[] = [
         title: 'Complete Evaluation Statements',
         description: 'Fill in key evaluation and deployment terms',
         items: [
-          { question: 'The _____ model has four levels: Reaction, Learning, Behavior, Results', correct: 'Kirkpatrick', options: [] },
-          { question: '_____ measures if learners completed and passed the learning object', correct: 'Performance metric', options: [] },
-          { question: 'SCORM stands for _____ _____ _____ Reference Model', correct: 'Shareable Content Object', options: [] },
-          { question: 'Pre/Post testing evaluates _____ improvement from the learning object', correct: 'learning', options: [] },
-          { question: 'WCAG ensures _____ compliance for users with disabilities', correct: 'accessibility', options: [] }
+          { id: 'eval-kirkpatrick-model', question: 'The _____ model has four levels: Reaction, Learning, Behavior, Results', correct: 'Kirkpatrick', options: [] },
+          { id: 'eval-performance-metric', question: '_____ measures if learners completed and passed the learning object', correct: 'Performance metric', options: [] },
+          { id: 'eval-scorm-reference-model', question: 'SCORM stands for _____ _____ _____ Reference Model', correct: 'Shareable Content Object', options: [] },
+          { id: 'eval-prepost-improvement', question: 'Pre/Post testing evaluates _____ improvement from the learning object', correct: 'learning', options: [] },
+          { id: 'eval-wcag-accessibility', question: 'WCAG ensures _____ compliance for users with disabilities', correct: 'accessibility', options: [] }
         ]
       },
       practicalActivity: {

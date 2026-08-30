@@ -37,6 +37,7 @@ export interface PosterSection {
   width: number;
   height: number;
   fontSize?: number;
+  fontWeight?: 'normal' | 'bold' | 'bolder' | 'lighter' | number;
   color?: string;
   backgroundColor?: string;
 }

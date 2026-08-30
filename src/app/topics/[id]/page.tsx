@@ -13,9 +13,7 @@ import {
 import { FiChevronDown } from 'react-icons/fi';
 
 interface TopicPageProps {
-  params: {
-    id: string;
-  };
+  params: Promise<{ id: string }>;
 }
 
 export default function TopicPage({ params }: TopicPageProps) {

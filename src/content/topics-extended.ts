@@ -556,11 +556,11 @@ export const EXTENDED_TOPICS: Topic[] = [
         title: 'Match Tools with Features',
         description: 'Match authoring tools with their primary features',
         items: [
-          { question: 'Articulate Storyline', correct: 'Interactive authoring, responsive design', options: [] },
-          { question: 'Adobe Captivate', correct: 'Screen recording, simulations', options: [] },
-          { question: 'Camtasia', correct: 'Video capture and editing', options: [] },
-          { question: 'Xerte', correct: 'Open source, SCORM compliant', options: [] },
-          { question: 'Oppia', correct: 'Exploratory learning, collaborative', options: [] }
+          { id: 'tool-articulate-storyline', question: 'Articulate Storyline', correct: 'Interactive authoring, responsive design', options: [] },
+          { id: 'tool-adobe-captivate', question: 'Adobe Captivate', correct: 'Screen recording, simulations', options: [] },
+          { id: 'tool-camtasia', question: 'Camtasia', correct: 'Video capture and editing', options: [] },
+          { id: 'tool-xerte', question: 'Xerte', correct: 'Open source, SCORM compliant', options: [] },
+          { id: 'tool-oppia', question: 'Oppia', correct: 'Exploratory learning, collaborative', options: [] }
         ]
       },
       practicalActivity: {

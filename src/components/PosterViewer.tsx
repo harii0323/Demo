@@ -24,6 +24,7 @@ export const PosterViewer: React.FC<PosterViewerProps> = ({ poster, className = 
                     className="p-4 rounded-lg border-2 border-gray-200"
                     style={{
                       fontSize: `${section.fontSize || 16}px`,
+                      fontWeight: section.fontWeight || 'normal',
                       color: section.color || '#1f2937',
                       backgroundColor: section.backgroundColor || 'transparent',
                     }}

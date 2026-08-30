@@ -5,9 +5,7 @@ import { TOPICS } from '@/content/topics';
 import { QuizEngine } from '@/components';
 
 interface QuizPageProps {
-  params: {
-    id: string;
-  };
+  params: Promise<{ id: string }>;
 }
 
 export default function QuizPage({ params }: QuizPageProps) {
